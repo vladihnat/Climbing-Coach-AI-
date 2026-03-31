@@ -1,0 +1,6 @@
+# Climb AI — Wall Pose Analysis
+# Install with:  pip install -r requirements.txt
+
+mediapipe>=0.10.9
+opencv-python>=4.8.0
+numpy>=1.24.0
